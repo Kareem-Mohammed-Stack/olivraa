@@ -1,0 +1,28 @@
+{%- comment -%}
+  Customer-facing copy: replace legacy brand names with Olivraa.
+  @param {string} text
+{%- endcomment -%}
+{%- assign clean_text = text
+  | replace: 'WezzaFamme', 'Olivraa'
+  | replace: 'wezzafamme', 'Olivraa'
+  | replace: 'Wezzafamme', 'Olivraa'
+  | replace: 'WezzaFemme', 'Olivraa'
+  | replace: 'Wezzafemme', 'Olivraa'
+  | replace: 'wezzafemme', 'Olivraa'
+  | replace: 'WEZZAFAMME', 'Olivraa'
+  | replace: 'WEZZAFEMME', 'Olivraa'
+  | replace: 'Mavoraa', 'Olivraa'
+  | replace: 'mavoraa', 'Olivraa'
+  | replace: 'MAVORAA', 'Olivraa'
+  | replace: 'Sollora', 'Olivraa'
+  | replace: 'SOLLORA', 'Olivraa'
+  | replace: 'sollora', 'Olivraa'
+  | replace: 'Solora', 'Olivraa'
+  | replace: 'solora', 'Olivraa'
+  | replace: 'Vostara', 'Olivraa'
+  | replace: 'vostara', 'Olivraa'
+  | replace: 'VOSTARA', 'Olivraa'
+  | replace: 'Grabora', 'Olivraa'
+  | replace: 'grabora', 'Olivraa'
+-%}
+{{ clean_text }}

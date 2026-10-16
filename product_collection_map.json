@@ -1,0 +1,862 @@
+{
+  "collections": [
+    "electrics",
+    "acessories",
+    "nutritionals",
+    "pets",
+    "best-sellers",
+    "new-arrivals"
+  ],
+  "counts": {
+    "electrics": 36,
+    "acessories": 9,
+    "nutritionals": 8,
+    "pets": 11,
+    "best-sellers": 31,
+    "new-arrivals": 9
+  },
+  "products": {
+    "15407190573304": {
+      "id": 15407190573304,
+      "title": "Sollora Lightweight Breathable Baby Carrier",
+      "cleanTitle": "Lightweight Breathable Baby Carrier",
+      "handle": "vostara-lightweight-breathable-baby-carrier",
+      "collections": [
+        "electrics"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0051_Gemini_Generated_Image_knfvvfknfvvfknfv.jpg?v=1791738970"
+    },
+    "15407190475000": {
+      "id": 15407190475000,
+      "title": "Sollora Professional Hair Dryer with Negative Ion Technology",
+      "cleanTitle": "Professional Hair Dryer with Negative Ion Technology",
+      "handle": "vostara-professional-hair-dryer-with-negative-ion-technology-1",
+      "collections": [
+        "electrics"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0032_Vostara_Professional_Hair_Dryer_with_Negative_Ion_Technology.jpg?v=1791738969"
+    },
+    "15407190442232": {
+      "id": 15407190442232,
+      "title": "Sollora Wireless Hair Straightening Comb with Negative Ion Technology",
+      "cleanTitle": "Wireless Hair Straightening Comb with Negative Ion Technology",
+      "handle": "vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1",
+      "collections": [
+        "electrics"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0004_d5be04db-c42c-4f96-94a9-fffb9b9214fe.jpg?v=1791738967"
+    },
+    "15407190343928": {
+      "id": 15407190343928,
+      "title": "Sollora Silicone Ice Cube Mold",
+      "cleanTitle": "Silicone Ice Cube Mold",
+      "handle": "vostara-silicone-ice-cube-mold",
+      "collections": [
+        "best-sellers"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0042_Vostara_Silicone_Ice_Cube_Mold.jpg?v=1791738966"
+    },
+    "15407190245624": {
+      "id": 15407190245624,
+      "title": "Sollora Solar System Pendant Necklace",
+      "cleanTitle": "Solar System Pendant Necklace",
+      "handle": "vostara-solar-system-pendant-necklace",
+      "collections": [
+        "acessories"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0068_Gemini_Generated_Image_r8rnl6r8rnl6r8rn.jpg?v=1791738964"
+    },
+    "15407190147320": {
+      "id": 15407190147320,
+      "title": "Sollora Round Fluffy Plush Pet Bed",
+      "cleanTitle": "Round Fluffy Plush Pet Bed",
+      "handle": "vostara-round-fluffy-plush-pet-bed",
+      "collections": [
+        "pets"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0029_Vostara_Round_Fluffy_Plush_Pet_Bed.jpg?v=1791738963"
+    },
+    "15407190081784": {
+      "id": 15407190081784,
+      "title": "Sollora pet Carrier Backpack for Small Dogs",
+      "cleanTitle": "pet Carrier Backpack for Small Dogs",
+      "handle": "pet-carrier-backpack-for-small-dogps",
+      "collections": [
+        "pets"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0028_Vostara_pet_Carrier_Backpack_for_Small_Dogs.jpg?v=1791738962"
+    },
+    "15407190049016": {
+      "id": 15407190049016,
+      "title": "Sollora Adjustable Heating Massage Neck Pillow with Memory Foam",
+      "cleanTitle": "Adjustable Heating Massage Neck Pillow with Memory Foam",
+      "handle": "vostora-adjustable-heating-massage-neck-pillow-with-memory-foam",
+      "collections": [
+        "best-sellers"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0060_Vostora_Adjustable_Heating_Massage_Neck_Pillow_with_Memory_Foam.jpg?v=1791738960"
+    },
+    "15407189983480": {
+      "id": 15407189983480,
+      "title": "Sollora Aluminum Alloy Folding Pants Hanger",
+      "cleanTitle": "Aluminum Alloy Folding Pants Hanger",
+      "handle": "aluminum-alloy-folding-pants-hanger",
+      "collections": [
+        "best-sellers"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/WhatsApp_Image_2026-08-10_at_4_43_51_PM_jpg.jpg?v=1791738959"
+    },
+    "15407189917944": {
+      "id": 15407189917944,
+      "title": "Sollora Handwoven Storage Basket with Removable Compartments",
+      "cleanTitle": "Handwoven Storage Basket with Removable Compartments",
+      "handle": "handwoven-storage-basket-with-removable-compartments",
+      "collections": [
+        "best-sellers"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/WhatsApp_Image_2026-08-10_at_4_43_52_PM_2__jpg.jpg?v=1791738958"
+    },
+    "15407189852408": {
+      "id": 15407189852408,
+      "title": "Sollora Cartoon Silicone AirPods Case Cover",
+      "cleanTitle": "Cartoon Silicone AirPods Case Cover",
+      "handle": "cartoon-silicone-airpods-case-cover",
+      "collections": [
+        "acessories"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/WhatsAppImage2026-08-10at4_43_51PM_1__jpg.jpg?v=1791738956"
+    },
+    "15407189786872": {
+      "id": 15407189786872,
+      "title": "Sollora Handheld Electric Garden Tiller and Weeder",
+      "cleanTitle": "Handheld Electric Garden Tiller and Weeder",
+      "handle": "handheld-electric-garden-tiller-and-weeder",
+      "collections": [
+        "electrics"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0073_Gemini_Generated_Image_y16pfhy16pfhy16p.jpg?v=1791738955"
+    },
+    "15407189721336": {
+      "id": 15407189721336,
+      "title": "Sollora  Eye Red Light Therapy Glasses",
+      "cleanTitle": "Eye Red Light Therapy Glasses",
+      "handle": "grabora-eye-red-light-therapy-glasses",
+      "collections": [
+        "electrics"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0059_Gemini_Generated_Image_6y28286y28286y28.jpg?v=1791738954"
+    },
+    "15407189688568": {
+      "id": 15407189688568,
+      "title": "Sollora Sunscreen Moisturizing Cream",
+      "cleanTitle": "Sunscreen Moisturizing Cream",
+      "handle": "sunscreen-moisturizing-cream",
+      "collections": [
+        "nutritionals"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0001_d1176cb4-3d41-4669-a336-e0b90feaeafe.jpg?v=1791738953"
+    },
+    "15407189623032": {
+      "id": 15407189623032,
+      "title": "Sollora Rotating Suction Cup Hooks with Adhesive Backing",
+      "cleanTitle": "Rotating Suction Cup Hooks with Adhesive Backing",
+      "handle": "rotating-suction-cup-hooks-with-adhesive-backing",
+      "collections": [
+        "best-sellers"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0066_d8942fbc-e6d2-4fb1-bbd3-c55093daf6ba.jpg?v=1791738951"
+    },
+    "15407189557496": {
+      "id": 15407189557496,
+      "title": "Sollora Hanging Sink Drain Basket for Kitchen Use",
+      "cleanTitle": "Hanging Sink Drain Basket for Kitchen Use",
+      "handle": "hanging-sink-drain-basket-for-kitchen-use",
+      "collections": [
+        "best-sellers"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/WhatsApp_Image_2026-08-10_at_4_43_52_PM_jpg.jpg?v=1791738949"
+    },
+    "15407189491960": {
+      "id": 15407189491960,
+      "title": "Sollora TruHear™ | Invisible Behind The Ears Hearing Aids",
+      "cleanTitle": "TruHear™ | Invisible Behind The Ears Hearing Aids",
+      "handle": "truhear™-invisible-behind-the-ears-hearing-aids",
+      "collections": [
+        "acessories",
+        "electrics"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0047_Vostara_TruHear___Invisible_Behind_The_Ears_Hearing_Aids.jpg?v=1791738948"
+    },
+    "15407189426424": {
+      "id": 15407189426424,
+      "title": "Sollora Orthopedic Insoles for Plantar Fasciitis Relief",
+      "cleanTitle": "Orthopedic Insoles for Plantar Fasciitis Relief",
+      "handle": "orthopedic-insoles-for-plantar-fasciitis-relief",
+      "collections": [
+        "best-sellers",
+        "electrics"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/WhatsApp_Image_2026-08-10_at_4_43_52_PM_1__jpg.jpg?v=1791738946"
+    },
+    "15407189360888": {
+      "id": 15407189360888,
+      "title": "Sollora Posture Corrector for Shoulder and Back Support",
+      "cleanTitle": "Posture Corrector for Shoulder and Back Support",
+      "handle": "posture-corrector-for-shoulder-and-back-support",
+      "collections": [
+        "best-sellers",
+        "electrics"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0067_0ea7d0e5-daa1-4cd8-bdf4-761f490c106c.jpg?v=1791738945"
+    },
+    "15407189295352": {
+      "id": 15407189295352,
+      "title": "Sollora Luminous Magic Beads DIY Educational Craft",
+      "cleanTitle": "Luminous Magic Beads DIY Educational Craft",
+      "handle": "luminous-magic-beads-diy-educational-craft",
+      "collections": [
+        "pets"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0074_Gemini_Generated_Image_mkizlrmkizlrmkiz.jpg?v=1791738944"
+    },
+    "15407189262584": {
+      "id": 15407189262584,
+      "title": "Sollora Knee Compression",
+      "cleanTitle": "Knee Compression",
+      "handle": "knee-compression",
+      "collections": [
+        "best-sellers"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0052_Gemini_Generated_Image_el6iquel6iquel6i.jpg?v=1791738942"
+    },
+    "15407189197048": {
+      "id": 15407189197048,
+      "title": "Sollora Solar Powered Outdoor Garden Hanging Light",
+      "cleanTitle": "Solar Powered Outdoor Garden Hanging Light",
+      "handle": "solar-powered-outdoor-garden-hanging-light",
+      "collections": [
+        "electrics"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0040_Vostara_Solar_Powered_Outdoor_Garden_Hanging_Light.jpg?v=1791738941"
+    },
+    "15407189098744": {
+      "id": 15407189098744,
+      "title": "Sollora  Fat-Burning Machine",
+      "cleanTitle": "Fat-Burning Machine",
+      "handle": "fat-burning-machine",
+      "collections": [
+        "electrics"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0055_Gemini_Generated_Image_5fgjbq5fgjbq5fgj.jpg?v=1791738940"
+    },
+    "15407189000440": {
+      "id": 15407189000440,
+      "title": "Sollora Foldable Fabric Storage Box with Dividers",
+      "cleanTitle": "Foldable Fabric Storage Box with Dividers",
+      "handle": "foldable-fabric-storage-box-with-dividers",
+      "collections": [
+        "best-sellers"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/WhatsAppImage2026-08-10at5_05_12PM_jpg.jpg?v=1791738938"
+    },
+    "15407188934904": {
+      "id": 15407188934904,
+      "title": "Sollora Universal 4-in-1 Wireless Fast Charger",
+      "cleanTitle": "Universal 4-in-1 Wireless Fast Charger",
+      "handle": "universal-4-in-1-wireless-fast-charger",
+      "collections": [
+        "electrics"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0063_d4cf838c-47bc-4fc2-955c-e0b5a4a7b5c4.jpg?v=1791738936"
+    },
+    "15407188869368": {
+      "id": 15407188869368,
+      "title": "Sollora Electric Toothbrush",
+      "cleanTitle": "Electric Toothbrush",
+      "handle": "electric-toothbrush",
+      "collections": [
+        "electrics"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0057_Gemini_Generated_Image_fc3p5sfc3p5sfc3p.jpg?v=1791738935"
+    },
+    "15407188803832": {
+      "id": 15407188803832,
+      "title": "Sollora Haisstronica 340PCS Solder",
+      "cleanTitle": "Haisstronica 340PCS Solder",
+      "handle": "haisstronica-340pcs-solder",
+      "collections": [
+        "best-sellers",
+        "electrics"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0053_Gemini_Generated_Image_ptnzvlptnzvlptnz_ee597a96-34c3-4ba2-a10a-5d36bb38edd8.jpg?v=1791738934"
+    },
+    "15407188705528": {
+      "id": 15407188705528,
+      "title": "Sollora Cordless Turbo Jet Leaf Blower",
+      "cleanTitle": "Cordless Turbo Jet Leaf Blower",
+      "handle": "cordless-turbo-jet-leaf-blower",
+      "collections": [
+        "electrics",
+        "new-arrivals"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0000_Gemini_Generated_Image_r1zx3lr1zx3lr1zx.jpg?v=1791738932"
+    },
+    "15407188672760": {
+      "id": 15407188672760,
+      "title": "Sollora Remote Control Color Changing Jellyfish USB Night Light",
+      "cleanTitle": "Remote Control Color Changing Jellyfish USB Night Light",
+      "handle": "remote-control-color-changing-jellyfish-usb-night-light",
+      "collections": [
+        "electrics"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0031_Vostara_Remote_Control_Color_Changing_Jellyfish_USB_Night_Light.jpg?v=1791738931"
+    },
+    "15407188607224": {
+      "id": 15407188607224,
+      "title": "Sollora Best Nature's Cosmetics Organic Soursop Oil",
+      "cleanTitle": "Best Nature's Cosmetics Organic Soursop Oil",
+      "handle": "best-natures-cosmetics-organic-soursop-oil",
+      "collections": [
+        "nutritionals",
+        "new-arrivals"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0012_Vostara_Best_Nature_s_Cosmetics_Organic_Soursop_Oil.jpg?v=1791738930"
+    },
+    "15407188541688": {
+      "id": 15407188541688,
+      "title": "Sollora Advanced Joint Support Formula",
+      "cleanTitle": "Advanced Joint Support Formula",
+      "handle": "advanced-joint-support-formula",
+      "collections": [
+        "nutritionals",
+        "new-arrivals"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0014_Vostara_Advanced_Joint_Support_Formula.jpg?v=1791738928"
+    },
+    "15407188508920": {
+      "id": 15407188508920,
+      "title": "Sollora Girls Faux Fur Hooded Coat",
+      "cleanTitle": "Girls Faux Fur Hooded Coat",
+      "handle": "girls-faux-fur-hooded-coat",
+      "collections": [
+        "best-sellers"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0009_Vostara_Girls_Faux_Fur_Hooded_Coat.jpg?v=1791738927"
+    },
+    "15407188476152": {
+      "id": 15407188476152,
+      "title": "Sollora Portable Dual Layer Jewelry Storage Box",
+      "cleanTitle": "Portable Dual Layer Jewelry Storage Box",
+      "handle": "portable-dual-layer-jewelry-storage-box",
+      "collections": [
+        "acessories"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0071_Gemini_Generated_Image_7rpisl7rpisl7rpi.jpg?v=1791738925"
+    },
+    "15407188443384": {
+      "id": 15407188443384,
+      "title": "Sollora vitamin",
+      "cleanTitle": "vitamin",
+      "handle": "vitamin",
+      "collections": [
+        "nutritionals"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0044_Vostara_vitamin.jpg?v=1791738923"
+    },
+    "15407188410616": {
+      "id": 15407188410616,
+      "title": "Sollora USB Star Projection Lamp",
+      "cleanTitle": "USB Star Projection Lamp",
+      "handle": "usb-star-projection-lamp",
+      "collections": [
+        "electrics"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0046_Vostara_USB_Star_Projection_Lamp.jpg?v=1791738921"
+    },
+    "15407188377848": {
+      "id": 15407188377848,
+      "title": "Sollora NŌX™ — Instant Sinus &amp; Pressure Relief",
+      "cleanTitle": "NŌX™ — Instant Sinus &amp; Pressure Relief",
+      "handle": "nox™-instant-sinus-amp-pressure-relief",
+      "collections": [
+        "nutritionals"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0020_Vostara_NOX_Instant_Sinus_amp_Pressure_Relief_1fe84001-a1a3-403a-93ae-104e95d3094c.jpg?v=1791738919"
+    },
+    "15407188312312": {
+      "id": 15407188312312,
+      "title": "Sollora TheraWrap",
+      "cleanTitle": "TheraWrap",
+      "handle": "therawrap™",
+      "collections": [
+        "best-sellers"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/IMG-20260602-WA0093_2.jpg?v=1791738917"
+    },
+    "15407188115704": {
+      "id": 15407188115704,
+      "title": "Sollora Ankle Balance Board",
+      "cleanTitle": "Ankle Balance Board",
+      "handle": "ankle-balance-board",
+      "collections": [
+        "electrics"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/92beaa5e-badb-455f-a03b-5640481461ea_1.jpg?v=1791738914"
+    },
+    "15407188050168": {
+      "id": 15407188050168,
+      "title": "Sollora Piece Maltose Stress Relief Toys Set",
+      "cleanTitle": "Piece Maltose Stress Relief Toys Set",
+      "handle": "piece-maltose-stress-relief-toys-set",
+      "collections": [
+        "pets"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0036_Vostara_Piece_Maltose_Stress_Relief_Toys_Set.jpg?v=1791738912"
+    },
+    "15407187984632": {
+      "id": 15407187984632,
+      "title": "Sollora Portable Adjustable Telescopic Folding Stool",
+      "cleanTitle": "Portable Adjustable Telescopic Folding Stool",
+      "handle": "medieval-style-rabbit-family-figurine",
+      "collections": [
+        "best-sellers"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/281d1cfbc36899fdd93f70c019a10f4d_1.jpg?v=1791738911"
+    },
+    "15407187886328": {
+      "id": 15407187886328,
+      "title": "Sollora Retinol SeruRetinol Serumm",
+      "cleanTitle": "Retinol SeruRetinol Serumm",
+      "handle": "retinol-seruretinol-serumm",
+      "collections": [
+        "nutritionals",
+        "new-arrivals"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0030_Vostara_Retinol_SeruRetinol_Serumm_cf557eb5-6442-496b-b254-9c6d8c44c002.jpg?v=1791738909"
+    },
+    "15407187820792": {
+      "id": 15407187820792,
+      "title": "Sollora ClearVision™ Glass Oil Film Remove",
+      "cleanTitle": "ClearVision™ Glass Oil Film Remove",
+      "handle": "clearvision™-glass-oil-film-remove",
+      "collections": [
+        "best-sellers",
+        "nutritionals"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/99999_4fabdc1e-0dfc-49d9-906c-8a788f0bfda7.jpg_copy.jpg?v=1791738906"
+    },
+    "15407187722488": {
+      "id": 15407187722488,
+      "title": "Sollora Inflatable Maternity Mattress O-Shaped Air Cushion",
+      "cleanTitle": "Inflatable Maternity Mattress O-Shaped Air Cushion",
+      "handle": "vostara-inflatable-maternity-mattress-o-shaped-air-cushion",
+      "collections": [
+        "best-sellers"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0005_Vostara_Inflatable_Maternity_Mattress_O-Shaped_Air_Cushion_6ae3c035-ffb4-4413-972d-5831f7dad4ba.jpg?v=1791738905"
+    },
+    "15407187656952": {
+      "id": 15407187656952,
+      "title": "Sollora Soothing Patting Doll Pillow",
+      "cleanTitle": "Soothing Patting Doll Pillow",
+      "handle": "vostara-soothing-patting-doll-pillow",
+      "collections": [
+        "best-sellers",
+        "new-arrivals"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0039_Vostara_Soothing_Patting_Doll_Pillow.jpg?v=1791738903"
+    },
+    "15407187558648": {
+      "id": 15407187558648,
+      "title": "Sollora Cinema Immersion TV Backlight",
+      "cleanTitle": "Cinema Immersion TV Backlight",
+      "handle": "vostora-cinema-immersion-tv-backlight",
+      "collections": [
+        "electrics",
+        "new-arrivals"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0064_Gemini_Generated_Image_jo1jgdjo1jgdjo1j_bdf2cfc2-1a11-4ff8-8d58-198040639b7f.jpg?v=1791738902"
+    },
+    "15407187493112": {
+      "id": 15407187493112,
+      "title": "Sollora Hair-washing brush and shampoo comb",
+      "cleanTitle": "Hair-washing brush and shampoo comb",
+      "handle": "sollora-hair-washing-brush-and-shampoo-comb-1",
+      "collections": [
+        "best-sellers"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0056_watermarked_img_4800252094613985457_2eb2e9d4-5bec-4874-9925-19d810cf5548.jpg?v=1791738899"
+    },
+    "15407187394808": {
+      "id": 15407187394808,
+      "title": "Sollora Multifunctional Wireless Electric Cleaning Brush with Voice Prompt",
+      "cleanTitle": "Multifunctional Wireless Electric Cleaning Brush with Voice Prompt",
+      "handle": "sollora-multifunctional-wireless-electric-cleaning-brush-with-voice-prompt",
+      "collections": [
+        "electrics"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0072_4aebf55f-0ef1-4716-840d-94cbb6e8c618.jpg?v=1791738898"
+    },
+    "15407187329272": {
+      "id": 15407187329272,
+      "title": "Sollora LED Nail Lamp with Red Light Technology",
+      "cleanTitle": "LED Nail Lamp with Red Light Technology",
+      "handle": "sollora-led-nail-lamp-with-red-light-technology",
+      "collections": [
+        "electrics"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0024_Vostara_LED_Nail_Lamp_with_Red_Light_Technology.jpg?v=1791738896"
+    },
+    "15407187230968": {
+      "id": 15407187230968,
+      "title": "Sollora Electric Heating Ankle Protector with Vibration Massage and Graphene Technology",
+      "cleanTitle": "Electric Heating Ankle Protector with Vibration Massage and Graphene Technology",
+      "handle": "sollora-electric-heating-ankle-protector-with-vibration-massage-and-graphene-technology",
+      "collections": [
+        "best-sellers",
+        "electrics"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0010_Vostara_Electric_Heating_Ankle_Protector_with_Vibration_Massage_and_Graphene_Technology.jpg?v=1791738894"
+    },
+    "15407187165432": {
+      "id": 15407187165432,
+      "title": "Sollora\"Rotating Starry Sky Projection Night Light \"",
+      "cleanTitle": "\"Rotating Starry Sky Projection Night Light \"",
+      "handle": "sollorarotating-starry-sky-projection-night-light",
+      "collections": [
+        "electrics",
+        "new-arrivals"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0061_Vostara_Rotating_Starry_Sky_Projection_Night_Light.jpg?v=1791738893"
+    },
+    "15407187067128": {
+      "id": 15407187067128,
+      "title": "Sollora  Animal Shape Rechargeable Night Light",
+      "cleanTitle": "Animal Shape Rechargeable Night Light",
+      "handle": "sollora-animal-shape-rechargeable-night-light",
+      "collections": [
+        "electrics",
+        "new-arrivals"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0016_Vostara_Animal_Shape_Rechargeable_Night_Light.jpg?v=1791738891"
+    },
+    "15407187001592": {
+      "id": 15407187001592,
+      "title": "Sollora Neakasa P1 Pro Pet Grooming Clipper",
+      "cleanTitle": "Neakasa P1 Pro Pet Grooming Clipper",
+      "handle": "sollora-hair-washing-brush-and-shampoo-comb",
+      "collections": [
+        "electrics",
+        "pets"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0021_Vostara_Neakasa_P1_Pro_Pet_Grooming_Clipper.jpg?v=1791738889"
+    },
+    "15407186936056": {
+      "id": 15407186936056,
+      "title": "Sollora LED Desk Lamp",
+      "cleanTitle": "LED Desk Lamp",
+      "handle": "sollora-led-desk-lamp",
+      "collections": [
+        "electrics"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Gemini_Generated_Image_utwjiutwjiutwjiu_copy.jpg?v=1791738888"
+    },
+    "15407186837752": {
+      "id": 15407186837752,
+      "title": "Sollora Glass Oil Dispenser Bottle",
+      "cleanTitle": "Glass Oil Dispenser Bottle",
+      "handle": "sollora-glass-oil-dispenser-bottle",
+      "collections": [
+        "best-sellers",
+        "nutritionals"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0054_Gemini_Generated_Image_zbo9clzbo9clzbo9.jpg?v=1791738885"
+    },
+    "15407186772216": {
+      "id": 15407186772216,
+      "title": "Sollora Pet Spray Massage Comb Cat Steam Comb Hair Comb",
+      "cleanTitle": "Pet Spray Massage Comb Cat Steam Comb Hair Comb",
+      "handle": "sollora-pet-spray-massage-comb-cat-steam-comb-hair-comb",
+      "collections": [
+        "pets"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0037_Vostara_Pet_Spray_Massage_Comb_Cat_Steam_Comb_Hair_Comb.jpg?v=1791738884"
+    },
+    "15407186706680": {
+      "id": 15407186706680,
+      "title": "Sollora Luminous Drawing Board for Kids",
+      "cleanTitle": "Luminous Drawing Board for Kids",
+      "handle": "sollora-luminous-drawing-board-for-kids",
+      "collections": [
+        "best-sellers",
+        "electrics"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/6af8fdfa-32b6-4a61-9b87-8bef2fb51a41_20a93c36-3385-4607-99e9-c5fdaada2338.jpg?v=1791738883"
+    },
+    "15407186608376": {
+      "id": 15407186608376,
+      "title": "Sollora Inflatable Lumbar Reliever, Adjustable Air Bag Waist Support Plate to Relieve Lumbar Disc and Waist Stretching Artifact Wholesale",
+      "cleanTitle": "Inflatable Lumbar Reliever, Adjustable Air Bag Waist Support Plate to Relieve Lumbar Disc and Waist Stretching Artifact Wholesale",
+      "handle": "sollora-inflatable-lumbar-reliever-adjustable-air-bag-waist-support-plate-to-relieve-lumbar-disc-and-waist-stretching-artifact-wholesale",
+      "collections": [
+        "best-sellers",
+        "acessories"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/115009e8-ca3b-400c-bdb9-08117c0cc9ba_e94b85d3-9842-47c6-bc49-87923c276690.jpg?v=1791738881"
+    },
+    "15407186542840": {
+      "id": 15407186542840,
+      "title": "Sollora Wooden Magnetic Fishing Game for Kids",
+      "cleanTitle": "Wooden Magnetic Fishing Game for Kids",
+      "handle": "sollora-wooden-magnetic-fishing-game-for-kids",
+      "collections": [
+        "best-sellers"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0002_bf01b366-bd6e-45be-bafe-ed927868211f.jpg?v=1791738880"
+    },
+    "15407186477304": {
+      "id": 15407186477304,
+      "title": "Sollora Creative Fish Shaped Scale Scraper",
+      "cleanTitle": "Creative Fish Shaped Scale Scraper",
+      "handle": "sollora-creative-fish-shaped-scale-scraper",
+      "collections": [
+        "best-sellers",
+        "new-arrivals"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0011_Vostara_Creative_Fish_Shaped_Scale_Scraper.jpg?v=1791738878"
+    },
+    "15407186379000": {
+      "id": 15407186379000,
+      "title": "Sollora Mini USB Rechargeable Portable Juicer Cup",
+      "cleanTitle": "Mini USB Rechargeable Portable Juicer Cup",
+      "handle": "sollora-mini-usb-rechargeable-portable-juicer-cup",
+      "collections": [
+        "electrics"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0022_Vostara_Mini_USB_Rechargeable_Portable_Juicer_Cup.jpg?v=1791738876"
+    },
+    "15407186313464": {
+      "id": 15407186313464,
+      "title": "Sollora Hand Massager with Heating and Air Wave Technology",
+      "cleanTitle": "Hand Massager with Heating and Air Wave Technology",
+      "handle": "sollora-hand-massager-with-heating-and-air-wave-technology",
+      "collections": [
+        "electrics"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0008_Vostara_Hand_Massager_with_Heating_and_Air_Wave_Technology.jpg?v=1791738873"
+    },
+    "15407186247928": {
+      "id": 15407186247928,
+      "title": "Sollora Posture Corrector",
+      "cleanTitle": "Posture Corrector",
+      "handle": "sollora-posture-corrector",
+      "collections": [
+        "best-sellers",
+        "electrics"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0070_7a3a3176-14b4-4c41-a1e8-6dbe381b3ecf.jpg?v=1791738872"
+    },
+    "15407186116856": {
+      "id": 15407186116856,
+      "title": "Sollora Three-Layer Slow-Feeding Pet Bowl",
+      "cleanTitle": "Three-Layer Slow-Feeding Pet Bowl",
+      "handle": "sollora-three-layer-slow-feeding-pet-bowl",
+      "collections": [
+        "pets"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0048_Vostara_Three-Layer_Slow-Feeding_Pet_Bowl.jpg?v=1791738871"
+    },
+    "15407186018552": {
+      "id": 15407186018552,
+      "title": "Sollora Rainbow Teenie Stress Relief Ball",
+      "cleanTitle": "Rainbow Teenie Stress Relief Ball",
+      "handle": "sollora-rainbow-teenie-stress-relief-ball",
+      "collections": [
+        "best-sellers"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0065_Gemini_Generated_Image_hrd7k7hrd7k7hrd7.jpg?v=1791738868"
+    },
+    "15407185953016": {
+      "id": 15407185953016,
+      "title": "Sollora Infant Anti-Fall Head Protection Pillow",
+      "cleanTitle": "Infant Anti-Fall Head Protection Pillow",
+      "handle": "sollora-infant-anti-fall-head-protection-pillow",
+      "collections": [
+        "electrics"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0006_Vostara_Infant_Anti-Fall_Head_Protection_Pillow.jpg?v=1791738867"
+    },
+    "15407185854712": {
+      "id": 15407185854712,
+      "title": "Sollora EMS Foot Massage Pad with Pulse Technology",
+      "cleanTitle": "EMS Foot Massage Pad with Pulse Technology",
+      "handle": "sollora-ems-foot-massage-pad-with-pulse-technology",
+      "collections": [
+        "electrics"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0013_Vostara_Ankle_Balance_Board.jpg?v=1791738866"
+    },
+    "15407185789176": {
+      "id": 15407185789176,
+      "title": "Sollora Pet Dog Rear Leg Injury Recovery Support Harness",
+      "cleanTitle": "Pet Dog Rear Leg Injury Recovery Support Harness",
+      "handle": "sollora-pet-dog-rear-leg-injury-recovery-support-harness",
+      "collections": [
+        "pets"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0025_Vostara_Pet_Dog_Rear_Leg_Injury_Recovery_Support_Harness.jpg?v=1791738865"
+    },
+    "15407185690872": {
+      "id": 15407185690872,
+      "title": "Sollora Portable Bluetooth Karaoke Speaker with Microphone",
+      "cleanTitle": "Portable Bluetooth Karaoke Speaker with Microphone",
+      "handle": "sollora-portable-bluetooth-karaoke-speaker-with-microphone",
+      "collections": [
+        "electrics"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0035_d27a10ca-ecd9-402a-b515-d6fcd676abfe.jpg?v=1791738863"
+    },
+    "15407185625336": {
+      "id": 15407185625336,
+      "title": "Sollora Electric Water Gun with Light Effect",
+      "cleanTitle": "Electric Water Gun with Light Effect",
+      "handle": "sollora-electric-water-gun-with-light-effect-1",
+      "collections": [
+        "best-sellers",
+        "electrics"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0058_ead2b41d-bf9e-400b-8f97-7a0af3828b5a.jpg?v=1791738861"
+    },
+    "15407185559800": {
+      "id": 15407185559800,
+      "title": "Sollora Retro Digital Camera with HD Filters",
+      "cleanTitle": "Retro Digital Camera with HD Filters",
+      "handle": "sollora-retro-digital-camera-with-hd-filters",
+      "collections": [
+        "electrics"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/0f750c2f-9bb8-4ab6-93d6-8e416c6390b3_copy.jpg?v=1791738859"
+    },
+    "15407185461496": {
+      "id": 15407185461496,
+      "title": "Sollora Medieval Style Rabbit Family Figurine",
+      "cleanTitle": "Medieval Style Rabbit Family Figurine",
+      "handle": "sollora-medieval-style-rabbit-family-figurine",
+      "collections": [
+        "best-sellers"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0023_Vostara_Medieval_Style_Rabbit_Family_Figurine.jpg?v=1791738857"
+    },
+    "15407185395960": {
+      "id": 15407185395960,
+      "title": "Sollora Synthetic Hair Ponytail with Claw Clip",
+      "cleanTitle": "Synthetic Hair Ponytail with Claw Clip",
+      "handle": "sollora-synthetic-hair-ponytail-with-claw-clip",
+      "collections": [
+        "acessories"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0038_Vostara_Synthetic_Hair_Ponytail_with_Claw_Clip.jpg?v=1791738856"
+    },
+    "15407185330424": {
+      "id": 15407185330424,
+      "title": "Sollora Handmade Woven Crossbody Bag",
+      "cleanTitle": "Handmade Woven Crossbody Bag",
+      "handle": "sollora-handmade-woven-crossbody-bag",
+      "collections": [
+        "acessories"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0007_Vostara_Handmade_Woven_Crossbody_Bag.jpg?v=1791738853"
+    },
+    "15407185232120": {
+      "id": 15407185232120,
+      "title": "Sollora Silicone Pet Licking Slow Feeder Pad",
+      "cleanTitle": "Silicone Pet Licking Slow Feeder Pad",
+      "handle": "sollora-silicone-pet-licking-slow-feeder-pad",
+      "collections": [
+        "pets"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0041_Vostara_Silicone_Pet_Licking_Slow_Feeder_Pad.jpg?v=1791738853"
+    },
+    "15407185166584": {
+      "id": 15407185166584,
+      "title": "Sollora Smart Ring",
+      "cleanTitle": "Smart Ring",
+      "handle": "smart-ring",
+      "collections": [
+        "electrics",
+        "acessories"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0069_Gemini_Generated_Image_lgrmadlgrmadlgrm.jpg?v=1791738851"
+    },
+    "15407185068280": {
+      "id": 15407185068280,
+      "title": "Sollora Pet Dental Care Toothpaste and Toothbrush Set",
+      "cleanTitle": "Pet Dental Care Toothpaste and Toothbrush Set",
+      "handle": "pet-dental-care-toothpaste-and-toothbrush-set",
+      "collections": [
+        "pets"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0026_Vostara_Pet_Dental_Care_Toothpaste_and_Toothbrush_Set.jpg?v=1791738849"
+    },
+    "15407185002744": {
+      "id": 15407185002744,
+      "title": "Sollora Pet Chew Toy with Food Dispenser",
+      "cleanTitle": "Pet Chew Toy with Food Dispenser",
+      "handle": "pet-chew-toy-with-food-dispenser",
+      "collections": [
+        "pets"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0027_Vostara_Pet_Chew_Toy_with_Food_Dispenser.jpg?v=1791738847"
+    },
+    "15407184937208": {
+      "id": 15407184937208,
+      "title": "Sollora  Portable USB Rechargeable Bladeless Mini Fan",
+      "cleanTitle": "Portable USB Rechargeable Bladeless Mini Fan",
+      "handle": "sollora-portable-usb-rechargeable-bladeless-mini-fan",
+      "collections": [
+        "electrics"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0015_Vostara_Portable_USB_Rechargeable_Bladeless_Mini_Fan.jpg?v=1791738846"
+    },
+    "15407184838904": {
+      "id": 15407184838904,
+      "title": "Sollora Vitality™ MagicPro 2.0",
+      "cleanTitle": "Vitality™ MagicPro 2.0",
+      "handle": "sollora-vitality™-magicpro-2-0",
+      "collections": [
+        "best-sellers"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0003_Gemini_Generated_Image_swqmcfswqmcfswqm.jpg?v=1791738844"
+    },
+    "15407184773368": {
+      "id": 15407184773368,
+      "title": "Sollora  Breastfeeding",
+      "cleanTitle": "Breastfeeding",
+      "handle": "grabora-breastfeeding",
+      "collections": [
+        "best-sellers"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0018_Group_2.jpg?v=1791738842"
+    },
+    "15407184707832": {
+      "id": 15407184707832,
+      "title": "Sollora Waterproof Non-Slip PVC Shoe Covers",
+      "cleanTitle": "Waterproof Non-Slip PVC Shoe Covers",
+      "handle": "waterproof-non-slip-pvc-shoe-covers",
+      "collections": [
+        "acessories"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0043_Vostara_Waterproof_Non-Slip_PVC_Shoe_Covers.jpg?v=1791738841"
+    },
+    "15407184609528": {
+      "id": 15407184609528,
+      "title": "Sollora Westmore Beauty Body Coverage",
+      "cleanTitle": "Westmore Beauty Body Coverage",
+      "handle": "sollora-westmore-beauty-body-coverage",
+      "collections": [
+        "best-sellers"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0858/0307/3784/files/Designs_-_Copy_0050_Vostara_Westmore_Beauty_Body_Coverage_jpg.jpg?v=1791738839"
+    }
+  }
+}
